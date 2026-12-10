@@ -211,7 +211,12 @@ describe('Prayer Times API', () => {
   });
 
   test('handles alarm parameters correctly', async () => {
-    const mockEvent = { createAlarm: mock(() => {}) };
+    const mockEvent = {
+      createAlarm: mock(() => {}),
+      transparency: mock(() => {}),
+      busystatus: mock(() => {}),
+      x: mock(() => {}),
+    };
     mockCreateEvent.mockReturnValue(mockEvent);
 
     await GET(createMockRequest({ address: 'Cairo, Egypt', method: '5', alarm: '5,0,-5' }));

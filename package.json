@@ -26,7 +26,7 @@
     "ical-generator": "^10.0.0",
     "moment": "^2.30.1",
     "moment-timezone": "^0.6.0",
-    "next": "^16.1.4",
+    "next": "^16.4.1",
     "pdf-lib": "^1.17.1",
     "qrcode.react": "^4.2.0",
     "react": "^19.2.3",
@@ -44,5 +44,8 @@
     "lefthook": "^2.0.15",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "browserslist": "4.28.7"
   }
 }
